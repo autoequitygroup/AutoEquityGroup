@@ -1,6 +1,7 @@
 import React from 'react';
 import type { Metadata } from 'next'
 import { Playfair_Display, Montserrat } from 'next/font/google'
+import { Analytics } from '@vercel/analytics/next'
 import './globals.css'
 import AuthProviderWrapper from '../components/AuthProviderWrapper'
 
@@ -28,6 +29,7 @@ export default function RootLayout({
     <html lang="en">
       <body className={`${playfair.variable} ${montserrat.variable} font-montserrat bg-[#F8F7F4]`}>
         <AuthProviderWrapper>{children}</AuthProviderWrapper>
+        <Analytics />
       </body>
     </html>
   )
